@@ -1,0 +1,104 @@
+/* broskill design tokens: "Zoom-through", bone and red */
+:root {
+  /* Color: base */
+  --bone-50:  #F5F3EF; /* page */
+  --bone-100: #EBE8E2; /* surface */
+  --bone-200: #E1DDD5; /* raised surface */
+  --bone-300: #D3CEC4; /* hairline */
+  --bone-500: #A8A298; /* strong rule, decorative only */
+  --ink-600:  #5E5A54; /* muted text */
+  --ink-900:  #141414; /* text */
+  --red-600:  #D42A25; /* brand red */
+  --red-700:  #B5221E; /* red hover */
+  --white:    #FFFFFF;
+
+  /* Color: semantic */
+  --color-bg: var(--bone-50);
+  --color-bg-deep: var(--ink-900);
+  --color-surface: var(--bone-100);
+  --color-surface-raised: var(--bone-200);
+  --color-text: var(--ink-900);
+  --color-text-muted: var(--ink-600);
+  --color-accent: var(--red-600);
+  --color-accent-hover: var(--red-700);
+  --color-accent-contrast: var(--white);
+  --color-on-accent: var(--white);
+  --color-before: #C42B1C;
+  --color-good: #1A6B3C;
+  --color-border: var(--bone-300);
+  --color-border-strong: var(--bone-500);
+  --color-field-border: var(--ink-600);
+  --color-focus: var(--red-600);
+  --color-success: #1A6B3C;
+  --color-warning: #A15C00;
+  --color-danger: #C42B1C;
+
+  /* Sample client site (Sharma Sweets) shown inside the browser window */
+  --ss-bg: #F7E6E0;
+  --ss-ink: #4A2A1F;
+  --ss-muted: #7A5446;
+  --ss-saffron: #E9A23B;
+  --ss-pistachio: #9DBF6A;
+  --ss-rose: #D9776B;
+  --ss-line: #E6CBC1;
+  --old-link: #0000EE;
+  --old-grey: #9A9A9A;
+  --old-bg: #FFFFFF;
+  --old-marquee: #FFFF66;
+  --wa-green: #1E8E5A;
+  --wa-bubble: #DCF8C6;
+  --ss-card: #FFFFFF;
+  --old-ink: #000000;
+  --old-title: #8B0000;
+  --old-panel: #EEEEEE;
+
+  /* Type */
+  --font-display: "Funnel Display", "Arial Narrow", sans-serif;
+  --font-body: "Funnel Sans", system-ui, sans-serif;
+  --fs-display: clamp(3rem, 1.6rem + 6vw, 7.5rem);   /* 48 → 120 */
+  --fs-h1: clamp(2.5rem, 1.6rem + 3.8vw, 5rem);       /* 40 → 80 */
+  --fs-h2: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);   /* 28 → 44 */
+  --fs-h3: 1.375rem;
+  --fs-body: 1.125rem;
+  --fs-small: 0.9375rem;
+  --fs-score: clamp(4rem, 2rem + 8vw, 10rem);
+  --lh-tight: 0.92;
+  --lh-head: 1.05;
+  --lh-body: 1.6;
+  --track-display: -0.035em;
+  --measure: 62ch;
+
+  /* Space (8-based) */
+  --s-1: 0.25rem; --s-2: 0.5rem; --s-3: 0.75rem; --s-4: 1rem;
+  --s-5: 1.5rem;  --s-6: 2rem;   --s-7: 3rem;    --s-8: 4rem;
+  --s-9: 6rem;    --s-10: 9rem;
+  --container: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+
+  /* Shape */
+  --radius-window: 14px;  /* only the browser window and its chrome */
+  --radius-control: 10px; /* buttons, inputs */
+  --radius-pill: 999px;   /* score chips only */
+  --border-hair: 1px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(.2, .7, .1, 1);
+  --ease-inout: cubic-bezier(.65, 0, .35, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 700ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur-base: 0ms; --dur-slow: 0ms; }
+}
+
+/* Project mockup backdrops (each project keeps its own colours) */
+:root {
+  --mk-ev-bg: #DDEBE4;    --mk-ev-ink: #0E2A26;  --mk-ev-accent: #00A86B; --mk-ev-map: #EEF3EF; --mk-ev-road: #FFFFFF;
+  --mk-vir-bg: #F6DCDD;   --mk-vir-ink: #1A0E14;
+  --mk-sw-bg: #EBD8CF;
+  --mk-cl-bg: #DCE7F3;    --mk-cl-ink: #0B3D6B;  --mk-cl-accent: #1565C0; --mk-cl-old: #8A8A8A;
+  --mk-ut-bg: #E4E1DA;    --mk-ut-ink: #1B1B1B;
+  --mk-frame: #1C1C1E;
+}
