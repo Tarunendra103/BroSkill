@@ -172,6 +172,10 @@ a { color: inherit; }
 .person:first-child .mono { background: var(--color-accent); color: var(--color-accent-contrast); font-weight: 800; }
 .person-name { font: 800 clamp(1.5rem, 1rem + 1.6vw, 2.25rem)/1.05 var(--font-display); letter-spacing: -.03em; }
 .person-role { color: var(--color-text-muted); margin-top: var(--s-1); font-size: 1rem; }
+.person-link { display: inline-flex; align-items: center; gap: 6px; margin-top: var(--s-2); min-height: 32px; font-size: .9375rem; font-weight: 600; color: var(--color-accent); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: text-decoration-color var(--dur-fast) var(--ease-out); }
+.person-link:hover { text-decoration-color: currentColor; }
+.person-link svg { transition: transform var(--dur-fast) var(--ease-out); }
+.person-link:hover svg { transform: translate(2px, -2px); }
 .person-line { max-width: 40ch; }
 .person-group { color: var(--color-text-muted); font-size: var(--fs-small); text-align: right; }
 

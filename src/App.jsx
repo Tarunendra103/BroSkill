@@ -136,6 +136,12 @@ function Team() {
             <div className="person-main">
               <h3 className="person-name">{m.name}</h3>
               <p className="person-role">{m.role}</p>
+              {m.link && (
+                <a className="person-link" href={m.link.url} target="_blank" rel="noreferrer" aria-label={`${m.link.label} of ${m.name} (opens in a new tab)`}>
+                  {m.link.label}
+                  <svg aria-hidden="true" viewBox="0 0 12 12" width="11" height="11"><path d="M3.5 2.5h6v6M9.5 2.5 2.5 9.5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
+                </a>
+              )}
             </div>
             <p className="person-line">{m.line}</p>
             <span className="person-group">{m.group}</span>

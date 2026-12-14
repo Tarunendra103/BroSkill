@@ -42,11 +42,13 @@ export const steps = [
   },
 ]
 
+// Optional per person: link: { label: 'LinkedIn', url: 'https://...' }
 export const team = [
   {
     name: 'Tarunendra Singh Parihar',
     initials: 'TP',
     role: 'Founder and technical lead',
+    link: { label: 'View portfolio', url: 'https://tarunendra.vercel.app' },
     group: 'Technical',
     line: 'Runs the team, plans every project, and writes the code.',
   },
