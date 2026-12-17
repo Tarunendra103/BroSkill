@@ -58,17 +58,18 @@ export const team = [
     role: 'Developer',
     group: 'Technical',
     line: 'Builds the sites, the speed fixes, and the automations.',
-  },
+  }
+  ,
   {
-    name: 'Abhay Singh Bhadauriya',
-    initials: 'AB',
+    name: 'Mona Sharma',
+    initials: 'MS',
     role: 'Client partner',
     group: 'Clients',
     line: 'Your first call. Finds out what your business needs.',
   },
   {
-    name: 'Prabal Singh Kaurav',
-    initials: 'PK',
+    name: 'Kratika Bansal',
+    initials: 'KB',
     role: 'Client partner',
     group: 'Clients',
     line: 'Keeps you updated from the first call to launch day.',
