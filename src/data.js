@@ -52,28 +52,30 @@ export const team = [
     group: 'Technical',
     line: 'Runs the team, plans every project, and writes the code.',
   },
+  // {
+  //   name: 'Dev Gupta',
+  //   initials: 'DG',
+  //   role: 'Developer',
+  //   group: 'Technical',
+  //   line: 'Builds the sites, the speed fixes, and the automations.',
+  // }
+  // ,
+
   {
-    name: 'Dev Gupta',
-    initials: 'DG',
-    role: 'Developer',
-    group: 'Technical',
-    line: 'Builds the sites, the speed fixes, and the automations.',
-  }
-  ,
-  {
-    name: 'Mona Sharma',
-    initials: 'MS',
-    role: 'Client partner',
-    group: 'Clients',
-    line: 'Your first call. Finds out what your business needs.',
-  },
-  {
-    name: 'Kratika Bansal',
-    initials: 'KB',
+    name: 'Amandeep Bhadouria',
+    initials: 'AB',
     role: 'Client partner',
     group: 'Clients',
     line: 'Keeps you updated from the first call to launch day.',
   },
+  // {
+  //   name: 'Mona Sharma',
+  //   initials: 'MS',
+  //   role: 'Client partner',
+  //   group: 'Clients',
+  //   line: 'Your first call. Finds out what your business needs.',
+  // },
+  
 ]
 
 // Work shown on the site. kind: 'build' = made by the team, 'concept' = sample job to show our approach.
